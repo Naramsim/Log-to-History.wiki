@@ -20,4 +20,4 @@ To deploy correctly our tool the server must run a Linux distro and the followin
 
 `git clone https://github.com/Naramsim/access-log-parser.git`
 * Go in `main.py` and change the access log directory
-* Navigate via browser to the index contained in that folder
+* Navigate via browser to the index.php of flow.php contained in that folder
