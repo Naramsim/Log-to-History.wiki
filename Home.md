@@ -23,4 +23,4 @@ To deploy correctly our tool the server must run a Linux distro and the followin
 * Navigate via browser to the index.php of flow.php contained in that folder
 
 ## How it works
-Firstly a user must visit index.php or flow.php webpage, than 
+Firstly a user must visit index.php or flow.php webpage, than PHP call a Python script named main.py, this script generates two data files parsing the access log, when they are generated Javascript will load them and create the graph.
