@@ -21,11 +21,12 @@ To deploy correctly our tool the server must run a Linux distro and the followin
 
 `git clone https://github.com/Naramsim/access-log-parser.git` 
 
-* Enter the folder and give main.py the permission to be executable
+* Enter the folder and give main.py the permission to be executable and data to be writable by www-data
 
 ```shell
 cd Log-to-History
 chmod +x main.py
+chmod 777 data/
 ```
 
 * Install python requirements
