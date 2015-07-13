@@ -28,7 +28,7 @@ cd Log-to-History
 chmod +x main.py
 ```
 
-* install python requirements
+* Install python requirements
 
 `pip install -r requirements.txt`
 
