@@ -1,10 +1,11 @@
-## Welcome to the access-log-parser wiki!
+## Welcome to the Log to History wiki!
 
-Our access-log-parser is a tool that creates two beautiful graphs representing the user history on a specific website.
+Our Log to History is a tool that creates three beautiful graphs representing the user history on a specific website.
 
 Here a demo:
-* [Tree chart](https://mtgfiddle.me/tirocinio/pezze/)
+* [Tree graph](https://mtgfiddle.me/tirocinio/pezze/)
 * [Flow graph](https://mtgfiddle.me/tirocinio/pezze/flow.php)
+* [Stack chart](https://mtgfiddle.me/tirocinio/pezze/stack.php)
 
 As can be seen the graphs has been created with [D3](https://github.com/mbostock/d3), a powerfull graphics library.
 
@@ -20,20 +21,19 @@ To deploy correctly our tool the server must run a Linux distro and the followin
 
 `git clone https://github.com/Naramsim/access-log-parser.git` 
 
-* Enter the folder and give main.py the permission to be executable and /data to be writable
+* Enter the folder and give main.py the permission to be executable
 
 ```shell
 cd Log-to-History
 chmod +x main.py
-chmod 775 -R data/
 ```
 
 * install python requirements
 
 `pip install -r requirements.txt`
 
-* Go in `main.py` and change the access log directory
-* Navigate via browser to the index.php of flow.php contained in that folder
+* Go in `config.json` and change it accordingly to your website
+* Navigate via browser to the index.php contained in that folder
 
 ## How it works
-Firstly a user must visit [index.php](https://github.com/Naramsim/access-log-parser/wiki/Tree-chart) or [flow.php](https://github.com/Naramsim/access-log-parser/wiki/Flow-chart) webpage, than PHP call a Python script named [main.py](https://github.com/Naramsim/access-log-parser/wiki/Python-script), this script generates two data files parsing the access log, when they are generated Javascript will load them and create the graph.
+Firstly a user must visit a graph webpage(tree.php, flow.php, stack.php), he must choose a period to be analyzed, than PHP will call a Python script named `main.py`, this script generates a data file parsing the access log, when it is generated Javascript will load it and create the graph.
